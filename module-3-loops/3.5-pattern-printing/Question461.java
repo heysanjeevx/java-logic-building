@@ -1,4 +1,4 @@
-// Section 3.5 | Q461
+// Section 3.5 | Q461 (Pattern 1 - Right Half Pyramid)
 import java.util.Scanner;
 
 public class Question461 {
