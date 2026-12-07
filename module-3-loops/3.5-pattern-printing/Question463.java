@@ -1,4 +1,4 @@
-// Section 3.5 | Q461 (Pattern 3 - Right-Aligned triangle)
+// Section 3.5 | Q463 (Pattern 3 - Right-Aligned triangle)
 import java.util.Scanner;
 
 public class Question463 {
